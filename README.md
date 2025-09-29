@@ -1,6 +1,4 @@
-# Rate my Store   [![Live Demo](https://img.shields.io/badge/View_App-000?style=for-the-badge&logo=vercel&logoColor=white)](https://edviron-frontend-7rel.vercel.app/)
-
-
+# Rate my Store  
 
 
 RateMyStore is a full-stack web application designed to allow users to rate and review stores easily. The platform provides a simple and interactive way for customers to share feedback on stores while giving store owners insights into their performance. Admins can manage stores and users, ensuring the platform maintains quality and reliability.
@@ -79,67 +77,54 @@ To run this project, you will need to add the following environment variables to
 - Validates credentials and redirects users to the correct dashboard based on their role.
 -  This ensures only authorized users can access the platform and gives each role a personalized experience.
 ```
-### CreatePayment
+### Admin Dashboard
 ```
-- The Create Payment page allows admins to initiate fee payment requests for students.
+- View the list of all stores and users in the dashboard.
 
-- Admin selects the student info, enters payment details, and sends a request.
+- Add new stores and assign them to store owners.
 
-- The system generates a payment link and records the transaction.
-- This makes it easy for schools to collect fees digitally instead of handling manual payments.
+- Create and manage normal users and store owners.
+
+- Oversee and manage user roles for better access control.
+
 ```
-### CheckStatus.jsx
+### store_owner dashboard
 ```
-- The Check Status page lets users track the status of payment requests.
+- View the list of users who rated or liked your stores.
 
-- Shows whether a payment is Pending, Successful, or Failed.
+- See the average rating of each store you own.
 
-- Provides transaction details for transparency.
-- Parents and admins can quickly verify payment progress without confusion or delays.
+- Track customer feedback and reviews in detail.
+
+- Manage and update your store information easily.
+
 ```
-### Dashboard.jsx
-
-- The Dashboard acts as the control center for trustees
+### normal_user dashboard
 
 ``` 
-   Total transactions
+- Browse and view the list of available stores.
 
-   Successful, pending, failed payments
+- Give ratings and reviews to different stores.
 
-   Total collected amount 
-```
-- Provides a quick overview of financial performance.
-- This helps schools monitor revenue and payment health at a glance.
+- Update or edit your ratings and reviews anytime.
 
-### SchoolTransactions.jsx
-```
-- The School Transactions page lists all transactions for a specific school.
-
-- Supports search and filtering by student, date, or payment status.
-
-- Allows admins/trustees to drill down into transaction history for each school.
-- Ensures clear tracking of fees collected per institution, making audits and reports easy.
+- Track your submitted ratings and feedback history.   
 ```
 
 ## Scope and Extension
 
-- While Paysphere already covers core payment and school management features, there is plenty of room to scale and enhance the platform in the future:
-
-### Multi-Currency & International Payments
+### Review Moderation & Reporting
 ```
-- Expand beyond INR and enable payments in multiple currencies - - - (USD, EUR, etc.), along with real-time conversion. 
-This would make the platform usable for international schools.
+- Add a system for admins to moderate reviews and handle reports from users.  
+This ensures quality feedback, prevents spam, and maintains credibility on the platform. 
 ```
-### Notifications & Reminders
+### Loyalty & Rewards System
 ```
 - Integrate email, SMS, or push notifications to remind parents about pending payments and confirm successful transactions, improving communication and reducing defaults.
 ```
-### Advanced Analytics Dashboard
-```
--Introduce a visual analytics dashboard with charts and graphs that highlight fee collection trends, payment delays, and school-wise performance insights.
-```
 ### Role-based Dashboards
 
-```
-- Enhance role management with separate dashboards for trustees, school admins, and parents/students, ensuring tailored access to only relevant data and actions.
+```- Extend role management with tailored dashboards for admins, store owners, and normal users.  
+Each role would only see relevant data and actions, improving usability and security.  
+
 ```
